@@ -1,0 +1,588 @@
+========================================================================================================
+idna package 3.21 at /srv/fb2/mei8085/0919-idna-3-ef93c008/idna; bundled IDNA data Unicode 18.0.0; host unicodedata Unicode 15.0.0
+Script ranges used by valid_contexto (decoded from packed ranges):
+  Greek     (37 runs): U+0370..U+0373, U+0375..U+0377, U+037A..U+037D, U+037F..U+037F, U+0384..U+0384, U+0386..U+0386, U+0388..U+038A, U+038C..U+038C, U+038E..U+03A1, U+03A3..U+03E1, U+03F0..U+03FF, U+1D26..U+1D2A, U+1D5D..U+1D61, U+1D66..U+1D6A ...
+  Hiragana  (7 runs): U+3041..U+3096, U+309D..U+309F, U+1B001..U+1B11F, U+1B123..U+1B123, U+1B132..U+1B132, U+1B150..U+1B152, U+1F200..U+1F200
+  Katakana  (15 runs): U+30A1..U+30FA, U+30FD..U+30FF, U+31F0..U+31FF, U+32D0..U+32FE, U+3300..U+3357, U+FF66..U+FF6F, U+FF71..U+FF9D, U+1AFF0..U+1AFF3, U+1AFF5..U+1AFFB, U+1AFFD..U+1AFFE, U+1B000..U+1B000, U+1B120..U+1B122, U+1B124..U+1B128, U+1B155..U+1B155 ...
+  Han       (21 runs): U+2E80..U+2E99, U+2E9B..U+2EF3, U+2F00..U+2FD5, U+3005..U+3005, U+3007..U+3007, U+3021..U+3029, U+3038..U+303B, U+3400..U+4DBF, U+4E00..U+9FFF, U+F900..U+FA6D, U+FA70..U+FAD9, U+16FE2..U+16FE3, U+16FF0..U+16FF6, U+20000..U+2A6DF ...
+Script membership roster:
+  U+00B7 MIDDLE DOT                          scripts=(none / Common)
+  U+0374 GREEK NUMERAL SIGN                  scripts=(none / Common)
+  U+0375 GREEK LOWER NUMERAL SIGN            scripts=Greek
+  U+0387 GREEK ANO TELEIA                    scripts=(none / Common)
+  U+03B1 GREEK SMALL ALPHA                   scripts=Greek
+  U+02B9 MODIFIER LETTER PRIME               scripts=(none / Common)
+  U+30FB KATAKANA MIDDLE DOT                 scripts=(none / Common)
+  U+30A2 KATAKANA A                          scripts=Katakana
+  U+30FC KATAKANA-HIRAGANA PROLONGED         scripts=(none / Common)
+  U+3042 HIRAGANA A                          scripts=Hiragana
+  U+6F22 HAN                                 scripts=Han
+  U+3001 IDEOGRAPHIC COMMA                   scripts=(none / Common)
+  U+3002 IDEOGRAPHIC FULL STOP               scripts=(none / Common)
+  U+3005 IDEOGRAPHIC ITERATION MARK          scripts=Han
+  U+FF71 HALFWIDTH KATAKANA A                scripts=Katakana
+  U+AC00 HANGUL GA                           scripts=(none / Common)
+  U+05D0 HEBREW ALEF                         scripts=Hebrew
+
+========================================================================================================
+LABEL 'l·l'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 2]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 3]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--ll-0ea
+    encode uts46=True            OK -> xn--ll-0ea
+    uts46_remap                  OK -> 'l·l'
+
+========================================================================================================
+LABEL 'col·lectiu'   (length=10 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 2]    'o' U+006F gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER O
+      [ 3]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 4]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 5]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 6]    'e' U+0065 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER E
+      [ 7]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 8]    't' U+0074 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER T
+      [ 9]    'i' U+0069 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER I
+      [10]    'u' U+0075 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER U
+    valid_contexto(label, pos=3) = True   (0-based pos; punctuation at 1-based 4)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--collectiu-2pa
+    encode uts46=True            OK -> xn--collectiu-2pa
+    uts46_remap                  OK -> 'col·lectiu'
+
+========================================================================================================
+LABEL 'L·L'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'L' U+004C gc=Lu  idna=-         script=-                    LATIN CAPITAL LETTER L
+      [ 2]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 3]    'L' U+004C gc=Lu  idna=-         script=-                    LATIN CAPITAL LETTER L
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepoint
+        message : Codepoint U+004C at position 1 of 'L·L' not allowed
+        code    : disallowed_codepoint
+        cp      : U+004C   position(1-based in text): 1
+        text    : 'L·L'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+004C at position 1 of 'L·L' not allowed
+        code    : disallowed_codepoint
+        cp      : U+004C   position(1-based in text): 1
+        text    : 'L·L'
+    encode uts46=True            OK -> xn--ll-0ea
+    uts46_remap                  OK -> 'l·l'
+
+========================================================================================================
+LABEL 'l·L'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 2]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 3]    'L' U+004C gc=Lu  idna=-         script=-                    LATIN CAPITAL LETTER L
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'l·L'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'l·L'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'l·L'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'l·L'
+    encode uts46=True            OK -> xn--ll-0ea
+    uts46_remap                  OK -> 'l·l'
+
+========================================================================================================
+LABEL 'L·l'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'L' U+004C gc=Lu  idna=-         script=-                    LATIN CAPITAL LETTER L
+      [ 2]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 3]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepoint
+        message : Codepoint U+004C at position 1 of 'L·l' not allowed
+        code    : disallowed_codepoint
+        cp      : U+004C   position(1-based in text): 1
+        text    : 'L·l'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+004C at position 1 of 'L·l' not allowed
+        code    : disallowed_codepoint
+        cp      : U+004C   position(1-based in text): 1
+        text    : 'L·l'
+    encode uts46=True            OK -> xn--ll-0ea
+    uts46_remap                  OK -> 'l·l'
+
+========================================================================================================
+LABEL 'barcelona·cat'   (length=13 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'b' U+0062 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER B
+      [ 2]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+      [ 3]    'r' U+0072 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER R
+      [ 4]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 5]    'e' U+0065 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER E
+      [ 6]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 7]    'o' U+006F gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER O
+      [ 8]    'n' U+006E gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER N
+      [ 9]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+      [10]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [11]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [12]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+      [13]    't' U+0074 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER T
+    valid_contexto(label, pos=9) = False   (0-based pos; punctuation at 1-based 10)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 10 in 'barcelona·cat'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 10
+        text    : 'barcelona·cat'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 10 in 'barcelona·cat'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 10
+        text    : 'barcelona·cat'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 10 in 'barcelona·cat'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 10
+        text    : 'barcelona·cat'
+    uts46_remap                  OK -> 'barcelona·cat'
+
+========================================================================================================
+LABEL 'col·lectiu'   (length=10 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 2]    'o' U+006F gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER O
+      [ 3]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 4]    '·' U+0387 gc=Po  idna=-         script=-                    GREEK ANO TELEIA NFC-> U+00B7
+      [ 5]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 6]    'e' U+0065 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER E
+      [ 7]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 8]    't' U+0074 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER T
+      [ 9]    'i' U+0069 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER I
+      [10]    'u' U+0075 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER U
+    valid_contexto(label, pos=3) = False   (0-based pos; punctuation at 1-based 4)
+    check_label (IDNA2008)       REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode default (strict)      REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode uts46=True            OK -> xn--collectiu-2pa
+    uts46_remap                  OK -> 'col·lectiu'
+
+========================================================================================================
+LABEL 'col‧lectiu'   (length=10 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 2]    'o' U+006F gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER O
+      [ 3]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 4]    '‧' U+2027 gc=Po  idna=-         script=-                    HYPHENATION POINT
+      [ 5]    'l' U+006C gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER L
+      [ 6]    'e' U+0065 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER E
+      [ 7]    'c' U+0063 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER C
+      [ 8]    't' U+0074 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER T
+      [ 9]    'i' U+0069 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER I
+      [10]    'u' U+0075 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER U
+    valid_contexto(label, pos=3) = False   (0-based pos; punctuation at 1-based 4)
+    check_label (IDNA2008)       REJECT InvalidCodepoint
+        message : Codepoint U+2027 at position 4 of 'col‧lectiu' not allowed
+        code    : disallowed_codepoint
+        cp      : U+2027   position(1-based in text): 4
+        text    : 'col‧lectiu'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+2027 at position 4 of 'col‧lectiu' not allowed
+        code    : disallowed_codepoint
+        cp      : U+2027   position(1-based in text): 4
+        text    : 'col‧lectiu'
+    encode uts46=True            REJECT InvalidCodepoint
+        message : Codepoint U+2027 at position 4 of 'col‧lectiu' not allowed
+        code    : disallowed_codepoint
+        cp      : U+2027   position(1-based in text): 4
+        text    : 'col‧lectiu'
+    uts46_remap                  OK -> 'col‧lectiu'
+
+========================================================================================================
+LABEL 'αʹ'   (length=2 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+      [ 2]    'ʹ' U+0374 gc=Lm  idna=-         script=-                    GREEK NUMERAL SIGN NFC-> U+02B9
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode default (strict)      REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode uts46=True            OK -> xn--jqa90c
+    uts46_remap                  OK -> 'αʹ'
+
+========================================================================================================
+LABEL 'αʹ'   (length=2 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+      [ 2]    'ʹ' U+02B9 gc=Lm  idna=PVALID    script=-                    MODIFIER LETTER PRIME
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--jqa90c
+    encode uts46=True            OK -> xn--jqa90c
+    uts46_remap                  OK -> 'αʹ'
+
+========================================================================================================
+LABEL '͵α'   (length=2 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '͵' U+0375 gc=Sk  idna=CONTEXTO  script=Greek                GREEK LOWER NUMERAL SIGN
+      [ 2]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+    valid_contexto(label, pos=0) = True   (0-based pos; punctuation at 1-based 1)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--wva4j
+    encode uts46=True            OK -> xn--wva4j
+    uts46_remap                  OK -> '͵α'
+
+========================================================================================================
+LABEL 'α͵'   (length=2 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+      [ 2]    '͵' U+0375 gc=Sk  idna=CONTEXTO  script=Greek                GREEK LOWER NUMERAL SIGN
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 2 in 'α͵'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 2
+        text    : 'α͵'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 2 in 'α͵'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 2
+        text    : 'α͵'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 2 in 'α͵'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 2
+        text    : 'α͵'
+    uts46_remap                  OK -> 'α͵'
+
+========================================================================================================
+LABEL '͵a'   (length=2 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '͵' U+0375 gc=Sk  idna=CONTEXTO  script=Greek                GREEK LOWER NUMERAL SIGN
+      [ 2]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+    valid_contexto(label, pos=0) = False   (0-based pos; punctuation at 1-based 1)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 1 in '͵a'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 1
+        text    : '͵a'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 1 in '͵a'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 1
+        text    : '͵a'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+0375 not allowed at position 1 in '͵a'
+        code    : contexto
+        cp      : U+0375   position(1-based in text): 1
+        text    : '͵a'
+    uts46_remap                  OK -> '͵a'
+
+========================================================================================================
+LABEL 'α·β'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+      [ 2]    '·' U+0387 gc=Po  idna=-         script=-                    GREEK ANO TELEIA NFC-> U+00B7
+      [ 3]    'β' U+03B2 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER BETA
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode default (strict)      REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+    uts46_remap                  OK -> 'α·β'
+
+========================================================================================================
+LABEL 'α·β'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'α' U+03B1 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER ALPHA
+      [ 2]    '·' U+00B7 gc=Po  idna=CONTEXTO  script=-                    MIDDLE DOT
+      [ 3]    'β' U+03B2 gc=Ll  idna=PVALID    script=Greek                GREEK SMALL LETTER BETA
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+    uts46_remap                  OK -> 'α·β'
+
+========================================================================================================
+LABEL 'ʹ'   (length=1 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'ʹ' U+0374 gc=Lm  idna=-         script=-                    GREEK NUMERAL SIGN NFC-> U+02B9
+    check_label (IDNA2008)       REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode default (strict)      REJECT IDNAError
+        message : Label must be in Normalization Form C
+        code    : not_nfc
+        cp      : -   position(1-based in text): -
+        text    : None
+    encode uts46=True            OK -> xn--jqa
+    uts46_remap                  OK -> 'ʹ'
+
+========================================================================================================
+LABEL 'ア・イ'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'ア' U+30A2 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER A
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'イ' U+30A4 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER I
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--ccke4x
+    encode uts46=True            OK -> xn--ccke4x
+    uts46_remap                  OK -> 'ア・イ'
+
+========================================================================================================
+LABEL 'ソフト・ウェア'   (length=7 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'ソ' U+30BD gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER SO
+      [ 2]    'フ' U+30D5 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER HU
+      [ 3]    'ト' U+30C8 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER TO
+      [ 4]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 5]    'ウ' U+30A6 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER U
+      [ 6]    'ェ' U+30A7 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER SMALL E
+      [ 7]    'ア' U+30A2 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER A
+    valid_contexto(label, pos=3) = True   (0-based pos; punctuation at 1-based 4)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--cckhd0g9b3dun
+    encode uts46=True            OK -> xn--cckhd0g9b3dun
+    uts46_remap                  OK -> 'ソフト・ウェア'
+
+========================================================================================================
+LABEL '漢・字'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '漢' U+6F22 gc=Lo  idna=PVALID    script=Han                  CJK UNIFIED IDEOGRAPH-6F22
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    '字' U+5B57 gc=Lo  idna=PVALID    script=Han                  CJK UNIFIED IDEOGRAPH-5B57
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--vek488jjom
+    encode uts46=True            OK -> xn--vek488jjom
+    uts46_remap                  OK -> '漢・字'
+
+========================================================================================================
+LABEL 'か・な'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'か' U+304B gc=Lo  idna=PVALID    script=Hiragana             HIRAGANA LETTER KA
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'な' U+306A gc=Lo  idna=PVALID    script=Hiragana             HIRAGANA LETTER NA
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--u8j2c9v
+    encode uts46=True            OK -> xn--u8j2c9v
+    uts46_remap                  OK -> 'か・な'
+
+========================================================================================================
+LABEL 'a・ケ'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'ケ' U+30B1 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER KE
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--a-9euvk
+    encode uts46=True            OK -> xn--a-9euvk
+    uts46_remap                  OK -> 'a・ケ'
+
+========================================================================================================
+LABEL 'ア・a'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'ア' U+30A2 gc=Lo  idna=PVALID    script=Katakana             KATAKANA LETTER A
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       OK -> None
+    encode default (strict)      OK -> xn--a-eeu1m
+    encode uts46=True            OK -> xn--a-eeu1m
+    uts46_remap                  OK -> 'ア・a'
+
+========================================================================================================
+LABEL 'a・b'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'a' U+0061 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER A
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'b' U+0062 gc=Ll  idna=PVALID    script=-                    LATIN SMALL LETTER B
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in 'a・b'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : 'a・b'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in 'a・b'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : 'a・b'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in 'a・b'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : 'a・b'
+    uts46_remap                  OK -> 'a・b'
+
+========================================================================================================
+LABEL '・'   (length=1 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+    valid_contexto(label, pos=0) = False   (0-based pos; punctuation at 1-based 1)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 1 in '・'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 1
+        text    : '・'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 1 in '・'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 1
+        text    : '・'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 1 in '・'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 1
+        text    : '・'
+    uts46_remap                  OK -> '・'
+
+========================================================================================================
+LABEL '가・나'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '가' U+AC00 gc=Lo  idna=PVALID    script=-                    HANGUL SYLLABLE GA
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    '나' U+B098 gc=Lo  idna=PVALID    script=-                    HANGUL SYLLABLE NA
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in '가・나'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : '가・나'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in '가・나'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : '가・나'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+30FB not allowed at position 2 in '가・나'
+        code    : contexto
+        cp      : U+30FB   position(1-based in text): 2
+        text    : '가・나'
+    uts46_remap                  OK -> '가・나'
+
+========================================================================================================
+LABEL '、・。'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    '、' U+3001 gc=Po  idna=-         script=-                    IDEOGRAPHIC COMMA
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    '。' U+3002 gc=Po  idna=-         script=-                    IDEOGRAPHIC FULL STOP
+    valid_contexto(label, pos=1) = False   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepoint
+        message : Codepoint U+3001 at position 1 of '、・。' not allowed
+        code    : disallowed_codepoint
+        cp      : U+3001   position(1-based in text): 1
+        text    : '、・。'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+3001 at position 1 of '、・' not allowed
+        code    : disallowed_codepoint
+        cp      : U+3001   position(1-based in text): 1
+        text    : '、・'
+    encode uts46=True            REJECT InvalidCodepoint
+        message : Codepoint U+3001 at position 1 of '、・' not allowed
+        code    : disallowed_codepoint
+        cp      : U+3001   position(1-based in text): 1
+        text    : '、・'
+    uts46_remap                  OK -> '、・.'
+
+========================================================================================================
+LABEL 'ｱ・ｲ'   (length=3 code points)
+    codepoints (1-based positions = Python code-point indices):
+      [ 1]    'ｱ' U+FF71 gc=Lo  idna=-         script=Katakana             HALFWIDTH KATAKANA LETTER A
+      [ 2]    '・' U+30FB gc=Po  idna=CONTEXTO  script=-                    KATAKANA MIDDLE DOT
+      [ 3]    'ｲ' U+FF72 gc=Lo  idna=-         script=Katakana             HALFWIDTH KATAKANA LETTER I
+    valid_contexto(label, pos=1) = True   (0-based pos; punctuation at 1-based 2)
+    check_label (IDNA2008)       REJECT InvalidCodepoint
+        message : Codepoint U+FF71 at position 1 of 'ｱ・ｲ' not allowed
+        code    : disallowed_codepoint
+        cp      : U+FF71   position(1-based in text): 1
+        text    : 'ｱ・ｲ'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+FF71 at position 1 of 'ｱ・ｲ' not allowed
+        code    : disallowed_codepoint
+        cp      : U+FF71   position(1-based in text): 1
+        text    : 'ｱ・ｲ'
+    encode uts46=True            OK -> xn--ccke4x
+    uts46_remap                  OK -> 'ア・イ'
+
+========================================================================================================
+DOMAIN 'col·lectiu.cat'
+    encode default (strict)      OK -> xn--collectiu-2pa.cat
+    encode uts46=True            OK -> xn--collectiu-2pa.cat
+
+========================================================================================================
+DOMAIN 'l·l.cat'
+    encode default (strict)      OK -> xn--ll-0ea.cat
+    encode uts46=True            OK -> xn--ll-0ea.cat
+
+========================================================================================================
+DOMAIN 'ア・イ.jp'
+    encode default (strict)      OK -> xn--ccke4x.jp
+    encode uts46=True            OK -> xn--ccke4x.jp
+
+========================================================================================================
+DOMAIN 'α·β.gr'
+    encode default (strict)      REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+    encode uts46=True            REJECT InvalidCodepointContext
+        message : Codepoint U+00B7 not allowed at position 2 in 'α·β'
+        code    : contexto
+        cp      : U+00B7   position(1-based in text): 2
+        text    : 'α·β'
+
+========================================================================================================
+DOMAIN 'L·L.cat'
+    encode default (strict)      REJECT InvalidCodepoint
+        message : Codepoint U+004C at position 1 of 'L·L' not allowed
+        code    : disallowed_codepoint
+        cp      : U+004C   position(1-based in text): 1
+        text    : 'L·L'
+    encode uts46=True            OK -> xn--ll-0ea.cat
+
