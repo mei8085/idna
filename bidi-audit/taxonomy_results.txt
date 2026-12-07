@@ -1,0 +1,182 @@
+corpus size: 174130
+stats: {'total': 174130, 'rfc_rejects': 138236, 'lib_bidi_accept': 71258, 'lib_alabel_reject': 141270, 'lib_alabel_accept': 32860, 'lib_bidi_reject': 102872}
+
+=== library check_bidi ACCEPTS but literal RFC6 rejects (by violated conds) ===
+conds (1,): 32798 labels; examples:
+    ' ' -> U+0020/WS
+    '!' -> U+0021/ON
+    '"' -> U+0022/ON
+    '#' -> U+0023/ET
+    '$' -> U+0024/ET
+    '%' -> U+0025/ET
+    '&' -> U+0026/ON
+    "'" -> U+0027/ON
+    '(' -> U+0028/ON
+    ')' -> U+0029/ON
+    '*' -> U+002A/ON
+    '+' -> U+002B/ES
+conds (6,): 2415 labels; examples:
+    '৴۩' -> U+09F4/L U+06E9/ON
+    '৴-' -> U+09F4/L U+002D/ES
+    '৴,' -> U+09F4/L U+002C/CS
+    '৴.' -> U+09F4/L U+002E/CS
+    '৴$' -> U+09F4/L U+0024/ET
+    '৴%' -> U+09F4/L U+0025/ET
+    '৴+' -> U+09F4/L U+002B/ES
+    '৴!' -> U+09F4/L U+0021/ON
+    '৴?' -> U+09F4/L U+003F/ON
+    '৴/' -> U+09F4/L U+002F/CS
+    '৴:' -> U+09F4/L U+003A/CS
+    '৴;' -> U+09F4/L U+003B/ON
+conds (5, 6): 120 labels; examples:
+    '৴ ' -> U+09F4/L U+0020/WS
+    '৵ ' -> U+09F5/L U+0020/WS
+    '৶ ' -> U+09F6/L U+0020/WS
+    '৷ ' -> U+09F7/L U+0020/WS
+    '৸ ' -> U+09F8/L U+0020/WS
+    '৹ ' -> U+09F9/L U+0020/WS
+    '૦ ' -> U+0AE6/L U+0020/WS
+    '૧ ' -> U+0AE7/L U+0020/WS
+    '૨ ' -> U+0AE8/L U+0020/WS
+    '૩ ' -> U+0AE9/L U+0020/WS
+    '૪ ' -> U+0AEA/L U+0020/WS
+    '૫ ' -> U+0AEB/L U+0020/WS
+conds (5,): 31 labels; examples:
+    'e 2' -> U+0065/L U+0020/WS U+0032/EN
+    'c, 5' -> U+0063/L U+002C/CS U+0020/WS U+0035/EN
+    'e ۴' -> U+0065/L U+0020/WS U+06F4/EN
+    'x ۵۸' -> U+0078/L U+0020/WS U+06F5/EN U+06F8/EN
+    'e ۹' -> U+0065/L U+0020/WS U+06F9/EN
+    'eּ19 ۴0ً' -> U+0065/L U+05BC/NSM U+0031/EN U+0039/EN U+0020/WS U+06F4/EN U+0030/EN U+064B/NSM
+    'x 7ּً' -> U+0078/L U+0020/WS U+0037/EN U+064B/NSM U+05BC/NSM
+    'c8 a' -> U+0063/L U+0038/EN U+0020/WS U+0061/L
+    'x ,・3' -> U+0078/L U+0020/WS U+002C/CS U+30FB/ON U+0033/EN
+    'x۶a۷- ۸' -> U+0078/L U+06F6/EN U+0061/L U+06F7/EN U+002D/ES U+0020/WS U+06F8/EN
+    'x ۹۲x۷' -> U+0078/L U+0020/WS U+06F9/EN U+06F2/EN U+0078/L U+06F7/EN
+    'e x۸' -> U+0065/L U+0020/WS U+0078/L U+06F8/EN
+
+=== library alabel ACCEPTS but literal RFC6 rejects (by violated conds) ===
+conds (1,): 5261 labels; examples [(label, check_bidi code)]:
+    '0' bidi= None -> U+0030:EN
+    '1' bidi= None -> U+0031:EN
+    '2' bidi= None -> U+0032:EN
+    '3' bidi= None -> U+0033:EN
+    '4' bidi= None -> U+0034:EN
+    '5' bidi= None -> U+0035:EN
+    '6' bidi= None -> U+0036:EN
+    '7' bidi= None -> U+0037:EN
+    '8' bidi= None -> U+0038:EN
+    '9' bidi= None -> U+0039:EN
+    '۰' bidi= None -> U+06F0:EN
+    '۱' bidi= None -> U+06F1:EN
+    '۲' bidi= None -> U+06F2:EN
+    '۳' bidi= None -> U+06F3:EN
+    '۴' bidi= None -> U+06F4:EN
+    '۵' bidi= None -> U+06F5:EN
+    '۶' bidi= None -> U+06F6:EN
+    '۷' bidi= None -> U+06F7:EN
+    '۸' bidi= None -> U+06F8:EN
+    '۹' bidi= None -> U+06F9:EN
+conds (6,): 15 labels; examples [(label, check_bidi code)]:
+    'あ・' bidi= None -> U+3042:L U+30FB:ON
+    'い・' bidi= None -> U+3044:L U+30FB:ON
+    'う・' bidi= None -> U+3046:L U+30FB:ON
+    'え・' bidi= None -> U+3048:L U+30FB:ON
+    'お・' bidi= None -> U+304A:L U+30FB:ON
+    'ア・' bidi= None -> U+30A2:L U+30FB:ON
+    'イ・' bidi= None -> U+30A4:L U+30FB:ON
+    'ウ・' bidi= None -> U+30A6:L U+30FB:ON
+    'エ・' bidi= None -> U+30A8:L U+30FB:ON
+    'オ・' bidi= None -> U+30AA:L U+30FB:ON
+    '漢・' bidi= None -> U+6F22:L U+30FB:ON
+    '字・' bidi= None -> U+5B57:L U+30FB:ON
+    'a-ִ' bidi= None -> U+0061:L U+002D:ES U+05B4:NSM
+    'a-ً' bidi= None -> U+0061:L U+002D:ES U+064B:NSM
+    'x-ָ' bidi= None -> U+0078:L U+002D:ES U+05B8:NSM
+
+=== position/code verification mismatches: 0 ===
+taxonomy corpus: 70317 labels; pool=121
+
+=== ACCEPTED BY alabel BUT RFC6 VIOLATED — buckets ===
+
+--- violations=(1,) first_dir=EN last_nonNSM_dir=EN ldh_shortcut=False count=2734
+    '0-۰'              dirs=[ENESEN              ] alabel=xn--0--lbe               via CONTEXTO at 3
+        codepoint classes: U+0030:PVALID U+002D:PVALID U+06F0:CONTEXTO
+    '00ְ'              dirs=[ENENNSM             ] alabel=xn--00-5id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+0030:PVALID U+05B0:PVALID
+    '00۰'              dirs=[ENENEN              ] alabel=xn--00-lbe               via CONTEXTO at 3
+        codepoint classes: U+0030:PVALID U+0030:PVALID U+06F0:CONTEXTO
+    '0a۰'              dirs=[ENLEN               ] alabel=xn--0a-lbe               via CONTEXTO at 3
+        codepoint classes: U+0030:PVALID U+0061:PVALID U+06F0:CONTEXTO
+    '0֑'               dirs=[ENNSM               ] alabel=xn--0-fec                via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+0591:PVALID
+    '0ְ0'              dirs=[ENNSMEN             ] alabel=xn--00-4id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+05B0:PVALID U+0030:PVALID
+    '0ְְ'              dirs=[ENNSMNSM            ] alabel=xn--0-6fca               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+05B0:PVALID U+05B0:PVALID
+    '0۰'               dirs=[ENEN                ] alabel=xn--0-hyc                via CONTEXTO at 2
+        codepoint classes: U+0030:PVALID U+06F0:CONTEXTO
+    '۰'                dirs=[EN                  ] alabel=xn--dmb                  via CONTEXTO at 1
+        codepoint classes: U+06F0:CONTEXTO
+
+--- violations=(1,) first_dir=EN last_nonNSM_dir=L ldh_shortcut=False count=416
+    '0aְ'              dirs=[ENLNSM              ] alabel=xn--0a-5id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+0061:PVALID U+05B0:PVALID
+    '0ְa'              dirs=[ENNSML              ] alabel=xn--0a-4id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+05B0:PVALID U+0061:PVALID
+    '0۰a'              dirs=[ENENL               ] alabel=xn--0a-kbe               via CONTEXTO at 2
+        codepoint classes: U+0030:PVALID U+06F0:CONTEXTO U+0061:PVALID
+    '۰-a'              dirs=[ENESL               ] alabel=xn---a-jbe               via CONTEXTO at 1
+        codepoint classes: U+06F0:CONTEXTO U+002D:PVALID U+0061:PVALID
+    '۰a'               dirs=[ENL                 ] alabel=xn--a-gyc                via CONTEXTO at 1
+        codepoint classes: U+06F0:CONTEXTO U+0061:PVALID
+    '۰aa'              dirs=[ENLL                ] alabel=xn--aa-jbe               via CONTEXTO at 1
+        codepoint classes: U+06F0:CONTEXTO U+0061:PVALID U+0061:PVALID
+
+--- violations=(1,) first_dir=EN last_nonNSM_dir=EN ldh_shortcut=True count=222
+    '0'                dirs=[EN                  ] alabel=0                        via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID
+    '0-0'              dirs=[ENESEN              ] alabel=0-0                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+002D:PVALID U+0030:PVALID
+    '00'               dirs=[ENEN                ] alabel=00                       via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0030:PVALID
+    '000'              dirs=[ENENEN              ] alabel=000                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0030:PVALID U+0030:PVALID
+    '0a0'              dirs=[ENLEN               ] alabel=0a0                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0061:PVALID U+0030:PVALID
+
+--- violations=(1,) first_dir=EN last_nonNSM_dir=L ldh_shortcut=True count=96
+    '0-a'              dirs=[ENESL               ] alabel=0-a                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+002D:PVALID U+0061:PVALID
+    '00a'              dirs=[ENENL               ] alabel=00a                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0030:PVALID U+0061:PVALID
+    '0a'               dirs=[ENL                 ] alabel=0a                       via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0061:PVALID
+    '0aa'              dirs=[ENLL                ] alabel=0aa                      via LDH-early-return (check_label line 469)
+        codepoint classes: U+0030:PVALID U+0061:PVALID U+0061:PVALID
+
+--- violations=(1,) first_dir=EN last_nonNSM_dir=ES ldh_shortcut=False count=64
+    '0-ְ'              dirs=[ENESNSM             ] alabel=xn--0--5id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0030:PVALID U+002D:PVALID U+05B0:PVALID
+
+--- violations=(6,) first_dir=L last_nonNSM_dir=ES ldh_shortcut=False count=16
+    'a-ְ'              dirs=[LESNSM              ] alabel=xn--a--5id               via codepoint-loop-passed -> check_bidi(default)
+        codepoint classes: U+0061:PVALID U+002D:PVALID U+05B0:PVALID
+
+=== END-TO-END idna.encode proofs (domains containing an RTL label) ===
+ACCEPT  RTL label then ASCII digit-leading LDH sibling               'א.123.example' -> xn--4db.123.example
+ACCEPT  Arabic RTL then digit-leading LDH                            'مثال.999.com' -> xn--mgbh0fb.999.com
+ACCEPT  digit-leading Ext-AI sole registrant + Arabic sibling        '۱.مثال' -> xn--emb.xn--mgbh0fb
+ACCEPT  Latin+hyphen+Hebrew-mark ending ES base + Hebrew sibling     'א.a-ִ.com' -> xn--4db.xn--a--ijd.com
+ACCEPT  Kana middot ON ending sibling + Arabic RTL                   'ا.あ・.com' -> xn--mgb.xn--l8j4u.com
+ACCEPT  Hebrew mark-only label starting EN digit + Hebrew sibling    'א.0ִ.com' -> xn--4db.xn--0-fgc.com
+ACCEPT  control: proper Hebrew registration                          'שלום.א' -> xn--9dbne9b.xn--4db
+REJECT  control: mixed numeral systems must fail                     'א0١ב.com' -> code=bidi_rule_4 pos=3 cp=0x661 msg=Can not mix numeral types in a right-to-left label
+
+=== check_bidi default vs check_ltr=True on cond-6 labels ===
+  'あ・'       default=accept             check_ltr=True=bidi_rule_6@pos2
+  'a-ִ'      default=accept             check_ltr=True=bidi_rule_6@pos2
+  'a-ً'      default=accept             check_ltr=True=bidi_rule_6@pos2
+  'x-ָ'      default=accept             check_ltr=True=bidi_rule_6@pos2
+  '123'      default=accept             check_ltr=True=bidi_rule_1@pos1
+  '۰'        default=accept             check_ltr=True=bidi_rule_1@pos1

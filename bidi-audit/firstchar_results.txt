@@ -1,0 +1,131 @@
+corpus size: 174130
+stats: {'total': 174130, 'rfc_rejects': 138236, 'lib_bidi_accept': 71258, 'lib_alabel_reject': 141270, 'lib_alabel_accept': 32860, 'lib_bidi_reject': 102872}
+
+=== library check_bidi ACCEPTS but literal RFC6 rejects (by violated conds) ===
+conds (1,): 32798 labels; examples:
+    ' ' -> U+0020/WS
+    '!' -> U+0021/ON
+    '"' -> U+0022/ON
+    '#' -> U+0023/ET
+    '$' -> U+0024/ET
+    '%' -> U+0025/ET
+    '&' -> U+0026/ON
+    "'" -> U+0027/ON
+    '(' -> U+0028/ON
+    ')' -> U+0029/ON
+    '*' -> U+002A/ON
+    '+' -> U+002B/ES
+conds (6,): 2415 labels; examples:
+    '৴۩' -> U+09F4/L U+06E9/ON
+    '৴-' -> U+09F4/L U+002D/ES
+    '৴,' -> U+09F4/L U+002C/CS
+    '৴.' -> U+09F4/L U+002E/CS
+    '৴$' -> U+09F4/L U+0024/ET
+    '৴%' -> U+09F4/L U+0025/ET
+    '৴+' -> U+09F4/L U+002B/ES
+    '৴!' -> U+09F4/L U+0021/ON
+    '৴?' -> U+09F4/L U+003F/ON
+    '৴/' -> U+09F4/L U+002F/CS
+    '৴:' -> U+09F4/L U+003A/CS
+    '৴;' -> U+09F4/L U+003B/ON
+conds (5, 6): 120 labels; examples:
+    '৴ ' -> U+09F4/L U+0020/WS
+    '৵ ' -> U+09F5/L U+0020/WS
+    '৶ ' -> U+09F6/L U+0020/WS
+    '৷ ' -> U+09F7/L U+0020/WS
+    '৸ ' -> U+09F8/L U+0020/WS
+    '৹ ' -> U+09F9/L U+0020/WS
+    '૦ ' -> U+0AE6/L U+0020/WS
+    '૧ ' -> U+0AE7/L U+0020/WS
+    '૨ ' -> U+0AE8/L U+0020/WS
+    '૩ ' -> U+0AE9/L U+0020/WS
+    '૪ ' -> U+0AEA/L U+0020/WS
+    '૫ ' -> U+0AEB/L U+0020/WS
+conds (5,): 31 labels; examples:
+    'e 2' -> U+0065/L U+0020/WS U+0032/EN
+    'c, 5' -> U+0063/L U+002C/CS U+0020/WS U+0035/EN
+    'e ۴' -> U+0065/L U+0020/WS U+06F4/EN
+    'x ۵۸' -> U+0078/L U+0020/WS U+06F5/EN U+06F8/EN
+    'e ۹' -> U+0065/L U+0020/WS U+06F9/EN
+    'eּ19 ۴0ً' -> U+0065/L U+05BC/NSM U+0031/EN U+0039/EN U+0020/WS U+06F4/EN U+0030/EN U+064B/NSM
+    'x 7ּً' -> U+0078/L U+0020/WS U+0037/EN U+064B/NSM U+05BC/NSM
+    'c8 a' -> U+0063/L U+0038/EN U+0020/WS U+0061/L
+    'x ,・3' -> U+0078/L U+0020/WS U+002C/CS U+30FB/ON U+0033/EN
+    'x۶a۷- ۸' -> U+0078/L U+06F6/EN U+0061/L U+06F7/EN U+002D/ES U+0020/WS U+06F8/EN
+    'x ۹۲x۷' -> U+0078/L U+0020/WS U+06F9/EN U+06F2/EN U+0078/L U+06F7/EN
+    'e x۸' -> U+0065/L U+0020/WS U+0078/L U+06F8/EN
+
+=== library alabel ACCEPTS but literal RFC6 rejects (by violated conds) ===
+conds (1,): 5261 labels; examples [(label, check_bidi code)]:
+    '0' bidi= None -> U+0030:EN
+    '1' bidi= None -> U+0031:EN
+    '2' bidi= None -> U+0032:EN
+    '3' bidi= None -> U+0033:EN
+    '4' bidi= None -> U+0034:EN
+    '5' bidi= None -> U+0035:EN
+    '6' bidi= None -> U+0036:EN
+    '7' bidi= None -> U+0037:EN
+    '8' bidi= None -> U+0038:EN
+    '9' bidi= None -> U+0039:EN
+    '۰' bidi= None -> U+06F0:EN
+    '۱' bidi= None -> U+06F1:EN
+    '۲' bidi= None -> U+06F2:EN
+    '۳' bidi= None -> U+06F3:EN
+    '۴' bidi= None -> U+06F4:EN
+    '۵' bidi= None -> U+06F5:EN
+    '۶' bidi= None -> U+06F6:EN
+    '۷' bidi= None -> U+06F7:EN
+    '۸' bidi= None -> U+06F8:EN
+    '۹' bidi= None -> U+06F9:EN
+conds (6,): 15 labels; examples [(label, check_bidi code)]:
+    'あ・' bidi= None -> U+3042:L U+30FB:ON
+    'い・' bidi= None -> U+3044:L U+30FB:ON
+    'う・' bidi= None -> U+3046:L U+30FB:ON
+    'え・' bidi= None -> U+3048:L U+30FB:ON
+    'お・' bidi= None -> U+304A:L U+30FB:ON
+    'ア・' bidi= None -> U+30A2:L U+30FB:ON
+    'イ・' bidi= None -> U+30A4:L U+30FB:ON
+    'ウ・' bidi= None -> U+30A6:L U+30FB:ON
+    'エ・' bidi= None -> U+30A8:L U+30FB:ON
+    'オ・' bidi= None -> U+30AA:L U+30FB:ON
+    '漢・' bidi= None -> U+6F22:L U+30FB:ON
+    '字・' bidi= None -> U+5B57:L U+30FB:ON
+    'a-ִ' bidi= None -> U+0061:L U+002D:ES U+05B4:NSM
+    'a-ً' bidi= None -> U+0061:L U+002D:ES U+064B:NSM
+    'x-ָ' bidi= None -> U+0078:L U+002D:ES U+05B8:NSM
+
+=== position/code verification mismatches: 0 ===
+=== first-class sweep outcome counts (non-L/R/AL first chars x suffixes) ===
+  first_bidi=AN  reject     bidi_rule_1 : 130
+  first_bidi=AN  reject     contexto : 30
+  first_bidi=AN  reject     disallowed_codepoint : 160
+  first_bidi=CS  reject     disallowed_codepoint : 80
+  first_bidi=EN  accept      : 220
+  first_bidi=EN  reject     bidi_rule_1 : 50
+  first_bidi=EN  reject     contexto : 50
+  first_bidi=ES  reject     disallowed_codepoint : 16
+  first_bidi=ES  reject     hyphen_start_end : 16
+  first_bidi=ET  reject     disallowed_codepoint : 96
+  first_bidi=NSM reject     leading_combiner : 3299
+  first_bidi=NSM reject     not_nfc : 413
+  first_bidi=ON  accept      : 3
+  first_bidi=ON  reject     contexto : 13
+  first_bidi=ON  reject     disallowed_codepoint : 1136
+  first_bidi=WS  reject     disallowed_codepoint : 32
+
+=== ACCEPTED examples per first bidi/category ===
+
+first bidi=EN general_cat=Nd (8 shown)
+   '0'            -> 0                      [U+0030:EN]
+   '0a'           -> 0a                     [U+0030:EN U+0061:L]
+   '0あ'           -> xn--0-x7t              [U+0030:EN U+3042:L]
+   '0ア'           -> xn--0-feu              [U+0030:EN U+30A2:L]
+   '0漢'           -> xn--0-pi0c             [U+0030:EN U+6F22:L]
+   '0aִ'          -> xn--0a-ijd             [U+0030:EN U+0061:L U+05B4:NSM]
+   '00'           -> 00                     [U+0030:EN U+0030:EN]
+   '0۰'           -> xn--0-hyc              [U+0030:EN U+06F0:EN]
+
+first bidi=ON general_cat=Po (3 shown)
+   '・あ'           -> xn--l8j3u              [U+30FB:ON U+3042:L]
+   '・ア'           -> xn--cckyj              [U+30FB:ON U+30A2:L]
+   '・漢'           -> xn--vek648p            [U+30FB:ON U+6F22:L]
